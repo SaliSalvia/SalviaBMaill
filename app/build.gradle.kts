@@ -100,7 +100,7 @@ dependencies {
 
     // okhttp 5.5.1+ pulls okhttp-android with minCompileSdk 37, which AGP 8.13.2
     // cannot provide (max compileSdk 36.1) and would break :app:checkDebugAarMetadata.
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
+    implementation("com.squareup.okhttp3:okhttp:5.5.1")
 
     implementation("com.sun.mail:android-mail:1.6.8")
     implementation("com.sun.mail:android-activation:1.6.8")
